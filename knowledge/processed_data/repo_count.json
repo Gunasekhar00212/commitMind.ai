@@ -1,0 +1,12 @@
+{
+  "pallets/flask": 33,
+  "encode/httpx": 60,
+  "psf/requests": 82,
+  "encode/starlette": 30,
+  "encode/uvicorn": 420,
+  "pallets/click": 29,
+  "pallets/werkzeug": 317,
+  "pallets/jinja": 15,
+  "more-itertools/more-itertools": 422,
+  "tqdm/tqdm": 521
+}
